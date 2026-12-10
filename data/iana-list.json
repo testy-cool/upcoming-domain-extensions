@@ -1464,7 +1464,7 @@
   "display": "bl",
   "status": "Eligible",
   "type": "country-code",
-  "manager": "Not assigned",
+  "manager": "",
   "script": "Latn",
   "script_name": "Latin",
   "language": "en"
@@ -3944,7 +3944,7 @@
   "display": "eh",
   "status": "Eligible",
   "type": "country-code",
-  "manager": "Not assigned",
+  "manager": "",
   "script": "Latn",
   "script_name": "Latin",
   "language": "en"
@@ -8224,7 +8224,7 @@
   "display": "mf",
   "status": "Eligible",
   "type": "country-code",
-  "manager": "Not assigned",
+  "manager": "",
   "script": "Latn",
   "script_name": "Latin",
   "language": "en"
@@ -11954,7 +11954,7 @@
   "display": "star",
   "status": "Active",
   "type": "generic",
-  "manager": "Star India Private Limited",
+  "manager": "JioStar India Private Limited",
   "script": "Latn",
   "script_name": "Latin",
   "language": "en"
@@ -13104,7 +13104,7 @@
   "display": "um",
   "status": "Eligible",
   "type": "country-code",
-  "manager": "Not assigned",
+  "manager": "",
   "script": "Latn",
   "script_name": "Latin",
   "language": "en"
