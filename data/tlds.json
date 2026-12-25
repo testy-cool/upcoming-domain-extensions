@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-24T13:27:29+00:00",
+ "collected_at": "2026-12-25T13:16:12+00:00",
  "counts": {
   "live": 1435,
   "applied": 975,
@@ -61635,6 +61635,11 @@
      "title": "Transfer of the .space domain to Radix Technologies Inc.",
      "date": "2024-02-07",
      "url": "https://www.iana.org/reports/tld-transfer/20240207-space"
+    },
+    {
+     "title": "Transfer of the .space domain to Squarespace Registry LLC",
+     "date": "2026-12-17",
+     "url": "https://www.iana.org/reports/tld-transfer/20261217-space"
     }
    ],
    "iana_url": "https://www.iana.org/domains/root/db/space",
