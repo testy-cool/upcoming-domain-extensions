@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-25T13:16:12+00:00",
+ "collected_at": "2026-12-26T12:38:18+00:00",
  "counts": {
   "live": 1435,
   "applied": 975,
@@ -7020,7 +7020,7 @@
    "delegated": "1999-05-20",
    "removed": null,
    "website": "https://bdia.btcl.com.bd/",
-   "whois": null,
+   "whois": "whois.btcl.net.bd",
    "script": "Latn",
    "script_name": "Latin",
    "language": "en",
@@ -62172,7 +62172,7 @@
    "registered": "2015-12-10",
    "delegated": "2015-12-18",
    "removed": null,
-   "website": "http://www.startv.com",
+   "website": "https://www.jiostar.com/",
    "whois": "whois.nic.star",
    "script": "Latn",
    "script_name": "Latin",
